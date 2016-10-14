@@ -1,1 +1,1 @@
-Future Location of Documentation for Graph Portal software
+For Graph Portal User Guide click the link: [Graph Portal User Guide](https://sanal.gitbooks.io/graph-portal-user-guide/content/)
